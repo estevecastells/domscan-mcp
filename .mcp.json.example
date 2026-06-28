@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "domscan": {
+      "url": "https://domscan.net/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_DOMSCAN_API_KEY"
+      }
+    }
+  }
+}

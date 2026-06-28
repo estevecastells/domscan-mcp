@@ -1,0 +1,29 @@
+{
+  "manifest_version": "0.2",
+  "name": "domscan",
+  "display_name": "DomScan",
+  "version": "1.0.0",
+  "description": "Domain intelligence over MCP: availability across 1500+ TLDs, DNS, WHOIS/RDAP, SSL/TLS, subdomains, valuation, email security and brand protection.",
+  "author": {
+    "name": "Esteve Castells"
+  },
+  "homepage": "https://domscan.net",
+  "documentation": "https://github.com/estevecastells/domscan-mcp",
+  "license": "MIT",
+
+  "user_config": {
+    "apiUrl": {
+      "type": "string",
+      "title": "API URL",
+      "description": "Base URL of the DomScan API",
+      "default": "https://domscan.net"
+    },
+    "apiKey": {
+      "type": "string",
+      "title": "API Key",
+      "description": "API key from your DomScan dashboard",
+      "sensitive": true,
+      "default": ""
+    }
+  }
+}
