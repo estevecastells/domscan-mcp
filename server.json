@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.estevecastells/domscan",
+  "title": "DomScan",
+  "description": "Domain intelligence for DNS, WHOIS/RDAP, TLS, reputation, valuation, and brand protection.",
+  "repository": {
+    "url": "https://github.com/estevecastells/domscan-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://domscan.net/mcp"
+    }
+  ]
+}

@@ -3,7 +3,7 @@
   "name": "domscan",
   "display_name": "DomScan",
   "version": "1.0.0",
-  "description": "Domain intelligence over MCP: availability across 1500+ TLDs, DNS, WHOIS/RDAP, SSL/TLS, subdomains, valuation, email security and brand protection.",
+  "description": "Domain intelligence over MCP: availability across 1,190+ TLDs, DNS, WHOIS/RDAP, SSL/TLS, subdomains, valuation, email security and brand protection.",
   "author": {
     "name": "Esteve Castells"
   },

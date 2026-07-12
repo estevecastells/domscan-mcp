@@ -7,11 +7,25 @@ DomScan is a domain intelligence platform that exposes its data over one REST AP
 - Website: https://domscan.net
 - MCP endpoint: `https://domscan.net/mcp` (Streamable HTTP)
 - Transport: Streamable HTTP (remote)
-- Auth: API key from your DomScan dashboard
+- Auth: OAuth discovery (recommended) or a DomScan API key
 
 ## Quick start
 
-### Claude Desktop / Claude Code
+### OAuth-aware clients
+
+Add `https://domscan.net/mcp` as a remote MCP server. DomScan publishes OAuth protected-resource and authorization-server metadata, so compatible clients can discover and complete authentication without a manually configured API key.
+
+```json
+{
+  "mcpServers": {
+    "domscan": {
+      "url": "https://domscan.net/mcp"
+    }
+  }
+}
+```
+
+### Claude Desktop / Claude Code with an API key
 
 Add to your MCP config (`claude_desktop_config.json` or `.mcp.json`):
 
@@ -33,7 +47,7 @@ Add to your MCP config (`claude_desktop_config.json` or `.mcp.json`):
 }
 ```
 
-### Native remote URL (clients that support Streamable HTTP)
+### Native remote URL with an API key
 
 ```json
 {
@@ -46,7 +60,7 @@ Add to your MCP config (`claude_desktop_config.json` or `.mcp.json`):
 }
 ```
 
-Get an API key at https://domscan.net. Confirm the exact auth header in your dashboard.
+Get an API key from the [DomScan dashboard](https://domscan.net/dashboard). OAuth is preferred when the client supports it. API keys remain available for clients that need explicit header authentication.
 
 ## What it can do
 
@@ -61,7 +75,7 @@ The server exposes domain-intelligence tools across these areas:
 - **Brand protection**: typosquatting detection, brand monitors and scans.
 - **Infrastructure**: IP lookup, hosting detection, ASN, technology/stack detection, MAC vendor lookup.
 
-See the full tool reference in the DomScan docs at https://domscan.net.
+See the [DomScan API documentation](https://domscan.net/docs) and [MCP setup guide](https://domscan.net/mcp-domain-checker).
 
 ## Why MCP
 
@@ -70,6 +84,8 @@ MCP lets an AI assistant call DomScan directly: ask "is acme.io available, and w
 ## Links
 
 - Product: https://domscan.net
+- API documentation: https://domscan.net/docs
+- MCP setup guide: https://domscan.net/mcp-domain-checker
 - MCP spec: https://modelcontextprotocol.io/
 - Datasets and APIs: https://domscan.net/tools
 
