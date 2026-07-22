@@ -62,6 +62,26 @@ Add to your MCP config (`claude_desktop_config.json` or `.mcp.json`):
 
 Get an API key from the [DomScan dashboard](https://domscan.net/dashboard). OAuth is preferred when the client supports it. API keys remain available for clients that need explicit header authentication.
 
+## Local MCP wrapper
+
+This repository includes a runnable stdio wrapper for clients that cannot connect directly to the hosted Streamable HTTP endpoint. It forwards requests to `https://domscan.net/mcp` using `DOMSCAN_API_KEY`.
+
+```bash
+npm install
+DOMSCAN_API_KEY=your-api-key npm start
+```
+
+If no API key is configured, the wrapper still starts and exposes only the read-only `domscan_mcp_status` tool. This lets MCP registries inspect and validate the server without granting access to domain-intelligence operations.
+
+### Docker
+
+```bash
+docker build -t domscan-mcp .
+docker run --rm -i -e DOMSCAN_API_KEY=your-api-key domscan-mcp
+```
+
+The local wrapper uses API-key authentication. Clients that support remote Streamable HTTP and OAuth should continue connecting directly to `https://domscan.net/mcp`; OAuth remains the recommended option for those clients.
+
 ## What it can do
 
 The server exposes domain-intelligence tools across these areas:
