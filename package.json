@@ -1,0 +1,23 @@
+{
+  "name": "@domscan/domscan-mcp",
+  "version": "1.0.0",
+  "description": "Runnable MCP wrapper for the hosted DomScan MCP endpoint.",
+  "type": "module",
+  "bin": {
+    "domscan-mcp": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "smoke": "node test/smoke.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0"
+  },
+  "overrides": {
+    "@hono/node-server": "^2.0.11"
+  },
+  "license": "MIT"
+}
