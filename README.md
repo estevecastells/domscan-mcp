@@ -109,6 +109,13 @@ MCP lets an AI assistant call DomScan directly: ask "is acme.io available, and w
 - MCP spec: https://modelcontextprotocol.io/
 - Datasets and APIs: https://domscan.net/tools
 
+## Related DomScan repositories
+
+- **[domscan-cli](https://github.com/estevecastells/domscan-cli)** — Official command-line client for the DomScan Domain Intelligence API
+- **[domscan-sdk](https://github.com/estevecastells/domscan-sdk)** — Official DomScan API SDKs for Node.js, Python, Go, Ruby, PHP, Java, C#, Kotlin, Swift and Rust
+- **[whois-parser-next](https://github.com/estevecastells/whois-parser-next)** — Community-maintained Ruby WHOIS parser sponsored by DomScan
+- **[awesome-domain-intelligence](https://github.com/estevecastells/awesome-domain-intelligence)** — Curated list of tools, APIs and datasets for DNS, WHOIS/RDAP, SSL and brand protection
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
